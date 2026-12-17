@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20Security-red?style=for-the-badge" alt="Web Security"/>
   <img src="https://img.shields.io/badge/Platform-PortSwigger%20Academy-orange?style=for-the-badge" alt="PortSwigger Academy"/>
   <img src="https://img.shields.io/badge/Notes-Markdown-blue?style=for-the-badge" alt="Markdown Notes"/>
 </p>
